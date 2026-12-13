@@ -8,7 +8,7 @@ I enjoy problem-solving in C++, building web apps with Python and Django, and wo
 - **Languages:** C++, Python, SQL
 - **Web:** Django, Flask, REST APIs, SQLite
 - **ML and data:** scikit-learn, Pandas, NumPy
-- **Cloud and DevOps:** AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Linux
+- **Cloud and DevOps:** AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, Linux
 - **Core CS:** Data Structures and Algorithms, OS, DBMS, Computer Networks
 
 ## 🚀 Projects
@@ -17,14 +17,20 @@ I enjoy problem-solving in C++, building web apps with Python and Django, and wo
 - **[Spam Detection](https://github.com/errahulpandey/spam-detection-project)**: full-stack email spam classifier using ML, with a Gmail-style interface, history and analytics
 - **[Quiz Project](https://github.com/errahulpandey/quiz_project)**: quiz application
 
-## 📜 Certifications and internships
+## 💼 Internships
 
-- AWS Academy Cloud Computing virtual internship (EduSkills, AICTE), 10 weeks
-- DevOps and Cloud Automation virtual internship (EduSkills, AICTE), 8 weeks
-- NPTEL Computer Networks, IIT Indore
+- AWS Academy Cloud Computing virtual internship (EduSkills, AICTE), Oct-Dec 2025, Grade O
+- DevOps and Cloud Automation virtual internship (EduSkills, AICTE), Oct-Dec 2026, Grade O (100%)
+
+## 📜 Certifications
+
+- AWS Academy Graduate - Cloud Foundations
+- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
+- Cisco CCNA: Introduction to Networks; Switching, Routing and Wireless Essentials; Enterprise Networking, Security and Automation
+- Cisco Python Essentials 1 and 2
+- NPTEL Computer Networks (IIT Indore, Elite) and Cloud Computing (IIT Kharagpur)
 - NASSCOM FutureSkills Prime: Data Science for Beginners (Gold)
-- Oracle Generative AI
 
 ## 🤝 Connect
 
-[LinkedIn](https://www.linkedin.com/in/rahulkumar-lnct/)
+[LinkedIn](https://www.linkedin.com/in/rahulkumar-ln/)
