@@ -15,7 +15,7 @@ I enjoy problem-solving in C++, building web apps with Python and Django, and wo
 
 - **[CoursePro](https://github.com/errahulpandey/coursepro)**: self-hosted course management platform with courses, lessons, quizzes, assignments, payments and certificates (Flask + SQLite)
 - **[Spam Detection](https://github.com/errahulpandey/spam-detection-project)**: full-stack email spam classifier using ML, with a Gmail-style interface, history and analytics
-- **[Quiz Project](https://github.com/errahulpandey/quiz_project)**: quiz application
+- **[Quiz Project](https://github.com/errahulpandey/quiz_project)**: Django web app with a 20-question objective (multiple-choice) quiz that checks answers and shows the score (Django + SQLite)
 
 ## 💼 Internships
 
