@@ -8,7 +8,7 @@ I enjoy problem-solving in C++, building web apps with Python and Django, and wo
 - **Languages:** C++, Python, SQL
 - **Web:** Django, REST APIs, SQLite
 - **ML and data:** scikit-learn, Pandas, NumPy
-- **Cloud and DevOps:** AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, Linux
+- **Cloud and DevOps:** AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions
 - **Core CS:** Data Structures and Algorithms, OS, DBMS, Computer Networks
 
 ## 🚀 Projects
