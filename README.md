@@ -1,12 +1,12 @@
 # Hi, I'm Rahul Kumar 👋
 
 CS undergrad at **LNCT Bhopal** (graduating 2027), seeking **SDE and Cloud internships**.
-I enjoy problem-solving in C++, building web apps with Python and Django, and working with cloud and DevOps tools.
+I enjoy problem-solving in C++, building web apps with Python and Flask, and working with cloud and DevOps tools.
 
 ## 🛠️ Tech stack
 
 - **Languages:** C++, Python, SQL
-- **Web:** Django, REST APIs, SQLite
+- **Web:** Flask, REST APIs, SQLite
 - **ML and data:** scikit-learn, Pandas, NumPy
 - **Cloud and DevOps:** AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions
 - **Core CS:** Data Structures and Algorithms, OS, DBMS, Computer Networks
